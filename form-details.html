@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Details</title>
+</head>
+<body>
+    <h2>Form Submitted Data</h2>
+
+    <p><strong>Name:</strong> <span id="dName"></span></p>
+    <p><strong>Email:</strong> <span id="dEmail"></span></p>
+    <p><strong>Message:</strong> <span id="dMessage"></span></p>
+
+    <script>
+        document.getElementById("dName").textContent = localStorage.getItem("name");
+        document.getElementById("dEmail").textContent = localStorage.getItem("email");
+        document.getElementById("dMessage").textContent = localStorage.getItem("message");
+    </script>
+
+</body>
+</html>
